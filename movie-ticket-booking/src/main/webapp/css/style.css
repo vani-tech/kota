@@ -1,0 +1,53 @@
+
+body{
+    background:#111;
+    color:white;
+}
+
+.login-body{
+    background:linear-gradient(to right,#000428,#004e92);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.login-box{
+    background:white;
+    color:black;
+    padding:40px;
+    border-radius:15px;
+    width:400px;
+}
+
+.movie-card{
+    transition:0.4s;
+}
+
+.movie-card:hover{
+    transform:scale(1.05);
+    box-shadow:0 0 20px red;
+}
+
+.screen{
+    background:white;
+    color:black;
+    padding:15px;
+    width:60%;
+    margin:auto;
+    border-radius:10px;
+}
+
+.seat{
+    width:50px;
+    height:50px;
+    border:none;
+    border-radius:10px;
+    margin:5px;
+    background:green;
+    color:white;
+}
+
+.booked{
+    background:red;
+}
